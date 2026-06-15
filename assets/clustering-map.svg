@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Agricultural clustering map">
+  <rect width="900" height="520" fill="#f7fbf4"/>
+  <rect x="44" y="42" width="812" height="436" rx="24" fill="#ffffff" stroke="#d9e8dc" stroke-width="3"/>
+  <text x="74" y="98" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#102018">Regional Productivity Clustering</text>
+  <g fill="none" stroke="#cfded2" stroke-width="2">
+    <path d="M110 380C200 290 240 340 310 230S470 168 520 250s150 20 232-88"/>
+    <path d="M120 185c95 22 148-18 230-38s176 6 272 60 130 36 188 8"/>
+    <path d="M132 290c92-24 171 36 270 22s167-76 292-40"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="16" font-weight="700">
+    <circle cx="170" cy="328" r="24" fill="#d64545"/><text x="203" y="334" fill="#102018">Low</text>
+    <circle cx="286" cy="242" r="23" fill="#f2b841"/><text x="320" y="248" fill="#102018">Medium</text>
+    <circle cx="440" cy="190" r="26" fill="#2e8b57"/><text x="476" y="196" fill="#102018">High</text>
+    <circle cx="610" cy="278" r="24" fill="#f2b841"/>
+    <circle cx="736" cy="184" r="27" fill="#2e8b57"/>
+    <circle cx="690" cy="358" r="22" fill="#d64545"/>
+  </g>
+  <rect x="108" y="414" width="684" height="44" rx="10" fill="#eef7ed"/>
+  <text x="132" y="443" font-family="Arial, sans-serif" font-size="20" fill="#102018">K-Means groups similar farming regions for targeted planning.</text>
+</svg>

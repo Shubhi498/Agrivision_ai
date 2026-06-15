@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="AI recommendation dashboard">
+  <rect width="900" height="520" fill="#f7fbf4"/>
+  <rect x="48" y="42" width="804" height="436" rx="24" fill="#ffffff" stroke="#d9e8dc" stroke-width="3"/>
+  <text x="78" y="96" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#102018">AI Recommendation Output</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="90" y="142" width="230" height="110" rx="14" fill="#e6f4ea"/>
+    <text x="118" y="184" font-size="18" fill="#5b6b60">Recommended Crop</text>
+    <text x="118" y="222" font-size="34" font-weight="700" fill="#102018">Wheat</text>
+    <rect x="360" y="142" width="230" height="110" rx="14" fill="#fff7df"/>
+    <text x="388" y="184" font-size="18" fill="#5b6b60">Expected Yield</text>
+    <text x="388" y="222" font-size="34" font-weight="700" fill="#102018">3100 kg/ha</text>
+    <rect x="630" y="142" width="230" height="110" rx="14" fill="#eaf1ff"/>
+    <text x="658" y="184" font-size="18" fill="#5b6b60">Risk Level</text>
+    <text x="658" y="222" font-size="34" font-weight="700" fill="#102018">Low</text>
+    <rect x="90" y="302" width="770" height="86" rx="14" fill="#102018"/>
+    <text x="126" y="352" font-size="24" font-weight="700" fill="#ffffff">Irrigation: Moderate | Action: Monitor rainfall and soil moisture</text>
+  </g>
+</svg>
